@@ -1,4 +1,4 @@
-Welcome to the RYB wiki!
+# RYB (Run Your Business)
 
 * [Who wants What](WhoWantsWhat)
 * [Standards and Conventions](StandardsAndConventions)
