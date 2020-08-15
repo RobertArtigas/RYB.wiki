@@ -1,6 +1,6 @@
 # **Who?** _wants_ **What?**
 
-What are the assertions? And are they facts or assumptions?
+What are the assertions? And are they facts you can verify or assumptions that you heard?
 
 * **Who?** _wants_ **What?**
   * Important VS Urgent
