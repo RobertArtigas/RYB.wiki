@@ -9,10 +9,4 @@ What are the assertions? And are they facts or assumptions?
 
 The left side is normally the developer, the right side is normally the manager.
 
-`
-                 IS Important
-               +
-IS Important 
-
-
-`
+![](http://justhinksolutions.blogspot.com/2013/01/time-management-and-setting-priorities.html)
