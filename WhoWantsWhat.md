@@ -12,4 +12,4 @@ What are the statements you are making? And are they facts you can verify or ass
 
 Since you are in charge of running your business, what will be your choices.
 
-[home](home)
+[Home](home)
