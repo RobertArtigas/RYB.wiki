@@ -12,4 +12,8 @@ What are the statements you are making? And are they facts you can verify or ass
 
 Since you are in charge of running your business, what will be your choices.
 
-[Home](home)
+
+[Code](https://github.com/RobertArtigas/RYB) 
+[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
