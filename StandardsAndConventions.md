@@ -5,4 +5,7 @@ These are the things that you consistently do to in your program that when other
 Programming is an individual and collaborative endeavor. A balance should to be reached. Get it working (solve the problem) and then go clean up the code (refactor) and leave a trail of bread crumbs (documentation or comments) for the next programmer to follow. Who knows who will be looking at the code six months from now. It might even be you.
 
 
-[Home](Home)
+[Code](https://github.com/RobertArtigas/DumpLoad) 
+[Wiki](https://github.com/RobertArtigas/DumpLoad/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
