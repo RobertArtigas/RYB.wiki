@@ -20,6 +20,14 @@ On the Languages Form, the update languages on disk template, messages and title
 
 You have now tied the window name to the procedure name and that makes it easier to search with a text editor and find the where the specific procedure is located and used. Additionally, you can search for the **L001-** text and find all the procedures related to that table. That is useful in finding possible duplicate browse and form procedures that have similar functionality.
 
+Adding the font to the procedure description lets you know this specific fact of the window. This makes sure that all your windows are done in a consistent font style. There are some older systems where the fonts are all over the place and the look and feel of the windows are varied.
+
+
+## REFACTOR (Done over time)
+
+If you inherit an older system built over time, chances are good that the descriptions are not consistent. As you work in each procedure, change to a standard description for all your windows. Just choose one with a font added to it. Over time, with the **Prototype Explorer** template you will know what has been cleaned up and what you need to work on.
+
+
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
 [Main](https://github.com/RobertArtigas) 
