@@ -7,6 +7,10 @@ Programming is an individual and collaborative endeavor. A balance should to be 
 **Write these standards down somewhere.** Make sure all programmers know where they are located. Make sure the standards are followed. Over time these standards will save a lot of programmer time in maintenance and training.
 
 
+### Development vs Maintenance
+
+There is no development coding vs maintenance coding. The moment you write a line of code down, it becomes a line of maintenance code. If you got the least experienced, the newest folks, fixing bugs right off the hiring line, without some form of mentorship, training, and code review, it will be the most costly code that the enterprise will ever create. And is the least experience person on the company business practices, the person you want fixing production code that handles your customers.
+
 
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
