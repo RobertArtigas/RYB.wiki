@@ -1,4 +1,4 @@
-# Locating yourself in a large application
+# Locating specific procedures in a large system
 
 Locating yourself in a large multi-DLL set of applications requires some discipline, consistency, and naming conventions. This page describes the convention used for the RES application collection. You can see some examples of the Browse/Form pairs in the [**RES International**](https://github.com/RobertArtigas/RES_Docs/wiki/International) and [**RES Location**](https://github.com/RobertArtigas/RES_Docs/wiki/Location) screen capture pages.
 
