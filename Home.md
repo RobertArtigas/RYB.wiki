@@ -1,8 +1,7 @@
 # RYB (Run Your Business)
 
-* [Who wants What](WhoWantsWhat)
-* [Standards and Conventions](StandardsAndConventions)
 * [Locating yourself in a large application](LargeApplication)
+* [Who wants What](WhoWantsWhat)
 
 
 [Code](https://github.com/RobertArtigas/RYB) 
