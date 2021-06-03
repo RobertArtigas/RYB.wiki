@@ -1,8 +1,7 @@
 # RYB (Run Your Business)
 
 * [Locating yourself in a large application](LargeApplication)
-* [Who wants What](WhoWantsWhat)
-
+*
 
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
