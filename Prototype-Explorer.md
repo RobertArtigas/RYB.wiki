@@ -1,8 +1,15 @@
 # Prototype Explorer (RYB_DLLS.TPW)
 
-
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_01.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_02.PNG)
+
+The created definition files for each application contains three sections that are delimited below by markers that define each section. The show the name, date, time, and description of each procedure or function. The sections are:
+
+! ========= IMPORTED INTO THIS APPLICATION =========
+! ========= LOCAL ONLY TO THIS APPLICATION =========
+! ========= EXPORTED FROM THIS APPLICATION =========
+
+There is a slight difference added to the data in the **IMPORTED** section. It contains the name of the DLL that the procedure or section is defined as the source of that procedure.
 
 ## resData.DLL
 
