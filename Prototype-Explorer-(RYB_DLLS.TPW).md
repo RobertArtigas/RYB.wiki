@@ -1,7 +1,7 @@
 # Prototype Explorer
 
 
-![A](https://github.com/RobertArtigas/RYB/wiki/blob/master/images/PROTOEXP_01.png)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_01.PNG)
 
 
 
