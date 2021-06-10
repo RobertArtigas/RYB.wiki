@@ -1,4 +1,4 @@
-# Equate Tables (RYB_GLOBALINC.TPW)
+# Equate Tables (RYB_CTABLES.TPW)
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/RYBTABLES_01.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/RYBTABLES_02.PNG)
