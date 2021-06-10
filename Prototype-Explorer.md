@@ -5,9 +5,11 @@
 
 The created definition files for each application contains three sections that are delimited below by markers that define each section. The show the name, date, time, and description of each procedure or function. The sections are:
 
+<code>
 ! ========= IMPORTED INTO THIS APPLICATION =========<br/>
 ! ========= LOCAL ONLY TO THIS APPLICATION =========<br/>
 ! ========= EXPORTED FROM THIS APPLICATION =========<br/>
+</code>
 
 There is a slight difference added to the data in the **IMPORTED** section. It contains the name of the DLL that the procedure or section is defined as the source of that procedure.
 
