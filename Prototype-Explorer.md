@@ -1,8 +1,11 @@
 # Prototype Explorer (RYB_DLLS.TPW)
 
-The **Prototype Explorer** #EXTENSION is one of the pieces that allows you to document and create an overall MAP of how each application is related to each other application. It tells you what is **IMPORTED** and **EXPORTED** to other applications, and what is **LOCAL** and does not leave this application. Adding this extension to all the applications gives you a [Large Application Map](https://github.com/RobertArtigas/RYB/wiki/Large-Application-Map), it also gives you a way to search for a specific procedure or function.
+The **Prototype Explorer** extension template is one of the pieces that allows you to document and create an overall MAP of how each application is related to each other application. It tells you what is **IMPORTED** and **EXPORTED** to other applications, and what is **LOCAL** and does not leave this application. Adding this extension to all the applications gives you a [Large Application Map](https://github.com/RobertArtigas/RYB/wiki/Large-Application-Map), it also gives you a way to search with a text editor for a specific procedure or function.
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_01.PNG)
+
+The parameters needed for the extension template are pretty straight forward and additional explanations are on the template itself about posible naming conventions. 
+
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_02.PNG)
 
 The created definition files for each application contains three sections that are delimited below by markers that define each section. The show the name, date, time, and description of each procedure or function. The sections are:
