@@ -3,6 +3,7 @@
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GLOBALINC_01.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GLOBALINC_02.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GLOBALINC_03.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GLOBALINC_04.PNG)
 
 
 [Code](https://github.com/RobertArtigas/RYB) 
