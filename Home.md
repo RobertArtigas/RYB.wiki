@@ -2,7 +2,7 @@
 
 **Clarion** as a framework that will generate code from a dictionary, a set of table structure definitions, will let you create many program solutions with a minimum amount of programming knowledge. This is a double-edged sword. You can build a set of business programs and therefore a business and get it running rather quickly with minimum of effort. 
 
-However, as time progresses and your application or set of applications gets bigger, you might be spending an increasing amount of time getting tasks done. This is the other side of the sword. What you do not know will eventually have to be looked at. 
+However, as time progresses and your application or set of applications gets bigger, you might be spending an increasing amount of time getting tasks done. This is the other side of the sword. What you do not know will eventually have to be looked at and figured out. 
 
 This normally takes someone with a bit more programming knowledge than you will have. Incorrect decisions that you have made will have to be corrected. You add hock changes will have to be tracked, and all programming will require having a map of where everything is located. Your business rules will have to be explained to someone that does not know your business.
 
