@@ -1,7 +1,7 @@
 # RYB (Run Your Business)
 
-* [Locating yourself in a large application](LargeApplication)
-* [Prototype Explorer](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer) (What procedure is located where)
+* [Locating yourself in a large application:](LargeApplication) Consistent standards.
+* [Prototype Explorer:](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer) Procedures in an application.
 
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
