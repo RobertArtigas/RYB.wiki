@@ -8,7 +8,7 @@ What you do not know will eventually have to be looked at. This normally takes s
 
 The **RYB templates** were created to help with the building of the knowledge where everything is located, and getting your business programming to the next level. Most of the time, you start by making things consistent across all your applications. This allows to build up the business knowledge and pass that knowledge to all that will work on your business.
 
-### Locating things are located
+### How to locate what you need
 
 * [Locating yourself in a large application:](LargeApplication) consistent standards.
 * [Prototype Explorer:](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer) procedures in an application.
