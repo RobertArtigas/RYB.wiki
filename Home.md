@@ -12,7 +12,7 @@ The **RYB templates** have been created out of necessity. As a programmer, I hav
 
 ### How to locate what you need
 
-* [Locating yourself in a large application:](LargeApplication) consistent standards.
+* [Locating yourself in a large application:](https://github.com/RobertArtigas/RYB/wiki/Large-Application-Map) consistent standards.
 * [Prototype Explorer:](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer) procedures in an application.
 * [Application, Module, Procedure:](https://github.com/RobertArtigas/RYB/wiki/Application,-Module,-Procedure) Who am I? Where am I? (**CtrlAltF9**)
 
