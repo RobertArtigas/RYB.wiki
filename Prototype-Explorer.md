@@ -35,7 +35,14 @@ There is a slight difference added to the data in the **IMPORTED** section. It c
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/PROTOEXP_10.PNG)
 
+##
+###
 
+Any government will work if authority and responsibility are equal and coordinate. This does not insure good government, it simply insures that it will work. But such governments are rare — most people want to run things, but want no part of the blame. 
+This used to be called the backseat driver syndrome.<BR/>
+_Robert A. Heinlein_
+
+##
 
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
