@@ -5,6 +5,15 @@
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/TRYOUTANDEXPIRE_03.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/TRYOUTANDEXPIRE_04.PNG)
 
+##
+###
+
+It is a truism that almost any sect, cult, or religion will legislate its creed into law if it acquires the political power to do so, and will follow it by suppressing opposition, subverting all education to seize early the minds of the young, and by killing, locking up, or driving underground all heretics.<BR/>
+_Robert A. Heinlein_
+
+
+##
+
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
 [Main](https://github.com/RobertArtigas) 
