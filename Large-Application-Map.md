@@ -29,6 +29,13 @@ Adding the font to the procedure description lets you know this specific fact of
 
 If you inherit an older system built over time, chances are good that the descriptions are not consistent. As you work in each procedure, change to a standard description for all your windows. Just choose one with a font added to it. Over time, with the **Prototype Explorer** template [**RYB_DLLS.TPW**](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer), you will know what has been cleaned up and what you need to work on.
 
+##
+###
+
+**What are the facts?** Again and again and again – what are the facts? Shun wishful thinking, ignore divine revelation, forget what the stars foretell, avoid opinion, care not what the neighbors think, never mind the unguessable verdict of history – what are the facts, and to how many decimal places? You pilot always into an unknown future; facts are your single clue. Get the facts!<BR/>
+_Robert A. Heinlein_
+
+##
 
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
