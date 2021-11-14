@@ -19,7 +19,7 @@ The **RYB templates** have been created out of necessity. As a programmer, I hav
 ##
 ###
 
-Sin lies only in hurting others unnecessarily. All other "sins" are invented nonsense. (Hurting yourself is not sinful — just stupid.)<BR/>
+Sin lies only in hurting others unnecessarily. All other "sins" are invented nonsense.<BR/>(Hurting yourself is not sinful — just stupid.)<BR/>
 _Robert A. Heinlein_
 
 ##
