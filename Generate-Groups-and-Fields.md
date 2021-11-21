@@ -14,8 +14,8 @@
 ##
 ###
 
-It is a bad sign when the people of a country stop identifying themselves with the country and start identifying with a group. A racial group. Or a religion. Or a language. Anything, as long as it isn't the whole population.<BR/>
-_Robert A. Heinlein_
+You can rule ignorance; you can manipulate the illiterate; you can do whatever you want when a people are uneducated, so that goes in line with corrupt business and corrupt politics.<BR/>
+_will.i.am_
 
 ##
 
