@@ -1,4 +1,4 @@
-# Prototype Explorer (RYB_DLLS.TPW)
+## Prototype Explorer (RYB_DLLS.TPW)
 
 The **Prototype Explorer** extension template is one of the pieces that allows you to document and create an overall MAP of how each application is related to each other application. It tells you what is **IMPORTED** and **EXPORTED** to other applications, and what is **LOCAL** and does not leave this application. Adding this extension to all the applications gives you a [Large Application Map](https://github.com/RobertArtigas/RYB/wiki/Large-Application-Map), it also gives you a way to search with a text editor for a specific procedure or function.
 
