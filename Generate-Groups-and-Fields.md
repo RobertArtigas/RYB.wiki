@@ -1,4 +1,4 @@
-# Generate Groups and Fields (RYB_GROUPSFIELDS.TPW)
+## Generate Groups and Fields (RYB_GROUPSFIELDS.TPW)
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GENGROUPSFIELDS_01.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GENGROUPSFIELDS_02.PNG)
