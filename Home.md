@@ -8,7 +8,9 @@ This normally takes someone with a bit more programming knowledge than you will 
 
 The **RYB templates** were created to help with the building of the knowledge where everything is located, and getting your business programming to the next level. Most of the time, you start by making things consistent across all your applications. This allows to build up the business knowledge and pass that knowledge to individuals that will work on your business programming.
 
-The **RYB templates** have been created out of necessity. As a programmer, I have been handed a large set of applications and been tasked to get something fixed or working related to the business logic, and no-one knows where the problem is located. Normally, they can tell you the procedure where failure exists. And if you get lucky, that is where the difficulty is. Most of the time it is not that simple.
+The **RYB templates** have been created out of necessity. As a programmer, I have been handed a large set of applications and been tasked to get something fixed or working related to the business logic, and no-one knows where the problem is located. Normally, they can tell you the procedure where failure exists. 
+
+And if you get lucky, that is where the difficulty is. Most of the time it is not that simple.
 The concern, or what is not working, is located, somewhere where you are not expecting. Welcome to the real world.
 
 ## How to locate what you need
