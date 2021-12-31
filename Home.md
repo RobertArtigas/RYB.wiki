@@ -1,6 +1,6 @@
 ## RYB (Run Your Business)
 
-**Clarion** as a framework that will generate code from a dictionary, a set of table structure definitions, will let you create many program solutions with a minimum amount of programming knowledge. This is a double-edged sword. You can build a set of business programs and therefore a business and get it running rather quickly with minimum of effort. 
+**_Clarion_ as a framework that will generate code from a dictionary (metadata storage)**, a set of table structure definitions and some additional information, will let you create many program solutions with a minimum amount of programming knowledge. This is a double-edged sword. You can build a set of business programs and therefore a business and get it running rather quickly with minimum of effort. 
 
 However, as time progresses and your application or set of applications gets bigger, you might be spending an increasing amount of time getting tasks done. This is the other side of the sword. What you do not know will eventually have to be looked at and figured out. 
 
