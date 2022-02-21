@@ -21,7 +21,7 @@ The concern, or what is not working, is located, somewhere where you are not exp
 
 ## Having some Class
 
-Somewhere along your coding way, you will get some [Class](https://github.com/RobertArtigas/RYB/wiki/I-Got-Class) going on. Those items that reduce the amount of coding in any project. And you start using classes and templates together to obliterate repetitive coding.
+Somewhere along your coding way, you will get some **Class** going on. Those items that reduce the amount of coding in any project. And you start using classes and templates together to obliterate repetitive coding.
 
 * [Global Control]
 
