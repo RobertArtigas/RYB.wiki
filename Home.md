@@ -19,8 +19,11 @@ The concern, or what is not working, is located, somewhere where you are not exp
 * [Prototype Explorer:](https://github.com/RobertArtigas/RYB/wiki/Prototype-Explorer) procedures in an application.
 * [Application, Module, Procedure:](https://github.com/RobertArtigas/RYB/wiki/Application,-Module,-Procedure) Who am I? Where am I? (**CtrlAltF9**)
 
-## Having Class
+## Having some Class
 
+Somewhere along your coding way, you will get some [Class](https://github.com/RobertArtigas/RYB/wiki/I-Got-Class) going on. Those items that reduce the amount of coding in any project. And you start using classes and templates together to obliterate repetitive coding.
+
+* [Global Control]
 
 
 ##
