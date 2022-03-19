@@ -34,6 +34,12 @@ _Robert A. Heinlein_
 
 ##
 
+"Thou art God," Mike repeated serenely. "That which groks. Anne is God. I am God. The happy grass are God, Jill groks in beauty always. Jill is God. All shaping and making and creating together—"<BR/>
+He croaked something in Martian and smiled.<BR/>
+_V.M. Smith, Stranger in a Strange Land_
+
+##
+
 [Code](https://github.com/RobertArtigas/RYB) 
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
 [Main](https://github.com/RobertArtigas) 
