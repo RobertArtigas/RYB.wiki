@@ -1,15 +1,15 @@
 ## Generate Groups and Structures (RYB_GROUPSTRUCTURE.TPW)
 
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_01.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_02.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_03.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_01.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_02.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_03.PNG)
 
 ##
 ###
 
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_04.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_05.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSSTRUCTURE_06.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_04.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_05.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURE_06.PNG)
 
 ##
 ###
