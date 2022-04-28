@@ -16,7 +16,7 @@
 
 All thought is immoral. <br/>
 Its very essence is destruction. <br/>
-If you think of anything, you kill it. <br/> 
+**If you think of anything, you kill it.** <br/> 
 Nothing survives being thought of. <br/>
 _- Oscar Wilde_
 
