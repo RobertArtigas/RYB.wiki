@@ -14,13 +14,12 @@
 ##
 ###
 
-All thought is immoral. 
-Its very essence is destruction.
-If you think of anything, you kill it. 
-Nothing survives 
-being thought of. 
+All thought is immoral. <br/>
+Its very essence is destruction. <br/>
+If you think of anything, you kill it. <br/> 
+Nothing survives being thought of. <br/>
+_- Oscar Wilde_
 
--Oscar Wilde
 ##
 
 [Code](https://github.com/RobertArtigas/RYB) 
