@@ -10,6 +10,8 @@
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURES_04.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURES_05.PNG)
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURES_06.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURES_07.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/GROUPSTRUCTURES_08.PNG)
 
 ##
 ###
