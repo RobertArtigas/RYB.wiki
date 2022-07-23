@@ -27,6 +27,14 @@ Somewhere along your coding way, you will get some **Class** going on. Those ite
 
 
 ##
+
+[Code](https://github.com/RobertArtigas/RYB) 
+[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+
+##
 ###
 
 Sin lies only in hurting others unnecessarily. All other "sins" are invented nonsense.<BR/>(Hurting yourself is not sinful — just stupid.)<BR/>
@@ -38,11 +46,4 @@ _Robert A. Heinlein_
 Thou art God," Mike repeated serenely. "That which groks. Anne is God. I am God. The happy grass are God, Jill groks in beauty always. Jill is God. All shaping and making and creating together—"<BR/>
 He croaked something in Martian and smiled.<BR/>
 _Valentine Michael Smith, Stranger in a Strange Land - Robert A. Heinlein_
-
-##
-
-[Code](https://github.com/RobertArtigas/RYB) 
-[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
 
