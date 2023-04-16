@@ -1,7 +1,7 @@
 ## Audit Help for Application (RYB_AUDIT002APP.TPW)
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_01.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_03.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_02.PNG)
 
 ##
 ###
