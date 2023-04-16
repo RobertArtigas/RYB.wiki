@@ -1,1 +1,24 @@
 ## Audit Help for Application (RYB_AUDIT002APP.TPW)
+
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_01.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_03.PNG)
+
+##
+###
+
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT02_HELPAPP_03.PNG)
+
+
+##
+[Code](https://github.com/RobertArtigas/RYB) 
+[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+
+Precedent is merely the assumption that somebody else, in the past with less information, nevertheless knows better than the man on the spot.<BR/>
+_Robert A. Heinlein_
+
+##
