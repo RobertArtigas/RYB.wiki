@@ -2,7 +2,7 @@
 
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT01_HELPDCT_01.PNG)
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT01_HELPDCT_03.PNG)
+![A](https://github.com/RobertArtigas/RYB/blob/master/images/AUDIT01_HELPDCT_02.PNG)
 
 ##
 ###
