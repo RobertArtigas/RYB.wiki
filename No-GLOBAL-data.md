@@ -17,3 +17,31 @@ I began to sense faintly that secrecy is the keystone of all tyranny. Not force,
 _Robert A. Heinlein_
 
 ##
+
+We will rise against <br/>
+Even though we don't know where we should begin <br/>
+Even though we can't see around the bend <br/>
+Oh, we know that we will rise against <br/>
+ <br/>
+Here we go, no we can't see the light <br/>
+And we don't know when, and we don't know why <br/>
+Seems time might be running out <br/>
+But we're not going down without <br/>
+Without  <br/>
+A Fight! <br/>
+ <br/>
+Give me something, I can hold onto <br/>
+In the darkest hour I ever knew <br/>
+Take my hand we'll see this through <br/>
+If this ships going down then that's our cue to <br/>
+FIGHT! <br/>
+ <br/>
+We will rise against <br/>
+Even though we don't know where we should begin <br/>
+Even though we can't see around the bend <br/>
+Oh, we know that we will rise against <br/>
+ <br/>
+_The Uprising - Pilot Hill <br/>
+The Darkest Hour_ <br/>
+
+##
