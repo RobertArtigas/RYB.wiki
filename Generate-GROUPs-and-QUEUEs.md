@@ -48,8 +48,10 @@ _-Jed McKenna’s Theory of Everything: The Enlightened Perspective_
 Beloved, parted from me and never parted, <br/>
 never and always touching and touched, <br/>
 we meet at the appointed place. <br/>
+<br/>
 Beloved, parted from me and never parted, <br/>
 never and always touching and touched, <br/>
 I await you. <br/>
+<br/>
 _Amok Time_
 ##
