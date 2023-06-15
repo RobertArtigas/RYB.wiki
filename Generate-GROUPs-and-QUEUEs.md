@@ -55,3 +55,8 @@ I await you. <br/>
 <br/>
 _Amok Time_
 ##
+
+Let the tree that grows from the root of sacrifice,
+lift us where suffering cannot reach.
+
+##
