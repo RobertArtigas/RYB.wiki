@@ -12,14 +12,16 @@
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/ICONS_10.PNG)
 
 ##
+
+[Code](https://github.com/RobertArtigas/RYB) 
+[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
 ###
 
 God is omnipotent, omniscient, and omnibenevolent - it says so right here on the label. If you have a mind capable of believing all three of these attributes simultaneously, I have a wonderful bargain for you.<BR/>No checks, please. Cash and in small bills.<BR/>
 _Robert A. Heinlein_
 
 ##
-
-[Code](https://github.com/RobertArtigas/RYB) 
-[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
