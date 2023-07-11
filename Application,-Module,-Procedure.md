@@ -16,3 +16,25 @@ _Robert A. Heinlein_
 [Wiki](https://github.com/RobertArtigas/RYB/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+Well, the years start comin' and they don't stop comin' <br>
+Fed to the rules and I hit the ground runnin' <br>
+Didn't make sense not to live for fun <br>
+Your brain gets smart, but your head gets dumb <br>
+So much to do, so much to see <br>
+So what's wrong with taking the backstreets? <br>
+You'll never know if you don't go (Go!) <br>
+You'll never shine if you don't glow <br>
+ <br>
+Hey now, you're an all star <br>
+Get your game on, go play <br>
+Hey now, you're a rock star <br>
+Get the show on, get paid <br>
+(And all that glitters is gold) <br>
+Only shootin' stars break the mold <br>
+ <br>
+_All Star - Smash Mouth_
+
+##
