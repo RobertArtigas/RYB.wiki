@@ -13,7 +13,7 @@
 ##
 ###
 
-Nor would anybody suspect. If was one thing all people took for granted, was the conviction that if you feed honest figures into a computer, honest figures come out. Never doubted it myself till I met a computer with a sense of humor.<BR/>
+Nor would anybody suspect. If was one thing all people took for granted, the conviction that if you feed honest figures into a computer, honest figures come out. Never doubted it myself till I met a computer with a sense of humor.<BR/>
 _Robert A. Heinlein_
 
 <!--
