@@ -25,7 +25,7 @@ Didn't make sense not to live for fun <br>
 Your brain gets smart, but your head gets dumb <br>
 So much to do, so much to see <br>
 So what's wrong with taking the backstreets? <br>
-You'll never know if you don't go (Go!) <br>
+You'll never know if you don't go <br>
 You'll never shine if you don't glow <br>
  <br>
 Hey now, you're an all star <br>
