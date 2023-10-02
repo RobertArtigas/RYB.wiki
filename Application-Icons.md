@@ -28,7 +28,6 @@ _Robert A. Heinlein_
 
 "Sometimes people don't want to hear the truth <br/>
 because they don't want their illusions destroyed." <br/>
- <br/>
 _-Friedrich Nietzsche_
 
 ##
