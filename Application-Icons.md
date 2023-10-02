@@ -25,3 +25,10 @@ God is omnipotent, omniscient, and omnibenevolent - it says so right here on the
 _Robert A. Heinlein_
 
 ##
+
+"Sometimes people don't want to hear the truth </br>
+because they don't want their illusions destroyed." </br>
+ </br>
+_-Friedrich Nietzsche_
+
+##
