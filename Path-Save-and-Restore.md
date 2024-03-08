@@ -15,5 +15,5 @@
 ###
 
 The more you love, the more you can love—and the more intensely you love. Nor is there any limit on how many you can love. If a person had time enough, he could love all of that majority who are decent and just.<BR/>
-_Robert A. Heinlein_
+_Time Enough for Love (1973) - Robert A. Heinlein_
 
