@@ -16,6 +16,11 @@
 Nor would anybody suspect. If was one thing all people took for granted, the conviction that if you feed honest figures into a computer, honest figures come out. Never doubted it myself till I met a computer with a sense of humor.<BR/>
 _Robert A. Heinlein_
 
+##
+###
+
+It is not hard to imagine serious public dangers emerging out of instances in which political, military, scientific or religious leaders are unable to distinguish fact from vivid fiction.<br/>
+_Demon-Haunted World - Carl Sagan_
 <!--
 ##
 
