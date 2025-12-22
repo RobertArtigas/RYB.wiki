@@ -41,7 +41,7 @@ Even though we don't know where we should begin <br/>
 Even though we can't see around the bend <br/>
 Oh, we know that we will rise against <br/>
  <br/>
-_The Uprising - Pilot Hill <br/>
+_[**The Uprising**](https://www.youtube.com/watch?v=7vZyxkJuIHs) - Pilot Hill <br/>
 The Darkest Hour_ <br/>
 
 ##
