@@ -1,3 +1,11 @@
+# Delphi VCL Class Hierarchy → Python (Tkinter) Equivalents
+
+> **Scope**
+> This keeps the *Delphi hierarchy layout* but substitutes the right-hand side with the **closest Tkinter/Python equivalent**.
+> Tkinter does not mirror VCL’s inheritance structure, so many entries are **conceptual mappings**.
+
+---
+
 # Delphi VCL Class Hierarchy (Modern – Delphi 12 Athens)
 
 > **Scope**
@@ -9,130 +17,130 @@
 
 ## Root
 
-- **TObject** | Clarion CLASS (base; no universal TObject equivalent)
+- **TObject** | object
 
 ## Persistence & Infrastructure
 
-- **TObject** | Clarion CLASS (base; no universal TObject equivalent)
-  - **TPersistent** | No direct equivalent; use Clarion classes + persistence via INIClass / file I/O as needed
-    - **TInterfacedPersistent** | No direct equivalent; Clarion interfaces are manual patterns (no COM-style base)
-    - **TStream** | FILE / BINARY file I/O (STREAM/READ/WRITE) or FileManager for files
-      - **TCustomMemoryStream** | In-memory buffer (BYTE/STRING buffer)
-        - **TMemoryStream** | In-memory buffer (BYTE/STRING buffer)
-      - **THandleStream** | OS handle-based I/O (WinAPI handle + file I/O routines)
-        - **TFileStream** | FILE driver / BINARY file I/O
-      - **TStringStream** | STRING buffer treated as a stream (STRING + file/string functions)
-    - **TStrings** | QUEUE of STRINGs / list of strings
-      - **TStringList** | QUEUE of STRINGs (sorted/searchable via code; or helper libs)
-    - **TCollection** | QUEUE (records) as a collection
-      - **TCollectionItem** | QUEUE record/row (one item)
-    - **TComponent** | No direct equivalent; Clarion does not use a component ownership model (use classes/managers)
-      - **TApplication** | APPLICATION/Frame (ABC: WindowManager over a FRAME/WINDOW)
-      - **TDataModule** | MODULE/global data + FileManager/Data classes (ABC)
-      - **TTimer** | ACCEPT loop EVENT:Timer / PROP:Timer
-      - **TImageList** | ICON/IMAGE resources used in LIST/TREE (no single ImageList base class)
+- **TObject** | object
+  - **TPersistent** | object (no TPersistent analogue)
+    - **TInterfacedPersistent** | object (interfaces via protocols/ABCs)
+    - **TStream** | io.IOBase / file-like object
+      - **TCustomMemoryStream** | io.BytesIO
+        - **TMemoryStream** | io.BytesIO
+      - **THandleStream** | os-level file descriptor wrapped by open() / io.FileIO
+        - **TFileStream** | open() / io.FileIO
+      - **TStringStream** | io.StringIO
+    - **TStrings** | list[str]
+      - **TStringList** | list[str] (or collections.UserList)
+    - **TCollection** | list[dict]/list[object]
+      - **TCollectionItem** | object/dict (one item)
+    - **TComponent** | tkinter.Misc (common base mixin for many widgets)
+      - **TApplication** | tkinter.Tk (root app)
+      - **TDataModule** | plain Python module/class (service container)
+      - **TTimer** | after() callback (tkinter widget.after)
+      - **TImageList** | tkinter.PhotoImage list/cache (or PIL ImageTk)
 
 ## Graphics
 
-- **TObject** | Clarion CLASS (base; no universal TObject equivalent)
-  - **TPersistent** | No direct equivalent; use Clarion classes + persistence via INIClass / file I/O as needed
-    - **TGraphic** | IMAGE data/resource (BMP/ICO/EMF/PNG via runtime/support)
-      - **TBitmap** | BITMAP/IMAGE resource
-      - **TIcon** | ICON resource
-      - **TMetafile** | EMF/WMF image resource (as supported)
-      - **TWICImage** | WIC-supported image formats (closest: runtime image loader / external libs)
+- **TObject** | object
+  - **TPersistent** | object (no TPersistent analogue)
+    - **TGraphic** | tkinter.PhotoImage / PIL Image
+      - **TBitmap** | tkinter.PhotoImage (PNG/GIF) or PIL Image
+      - **TIcon** | wm_iconphoto / iconbitmap (platform dependent)
+      - **TMetafile** | — (no native WMF/EMF; use PIL/other libs)
+      - **TWICImage** | PIL Image (Pillow) / ImageTk.PhotoImage
 
 ## Controls
 
-- **TObject** | Clarion CLASS (base; no universal TObject equivalent)
-  - **TPersistent** | No direct equivalent; use Clarion classes + persistence via INIClass / file I/O as needed
-    - **TComponent** | No direct equivalent; Clarion does not use a component ownership model (use classes/managers)
-      - **TControl** | WINDOW control (Clarion control on a WINDOW)
+- **TObject** | object
+  - **TPersistent** | object (no TPersistent analogue)
+    - **TComponent** | tkinter.Misc (common base mixin for many widgets)
+      - **TControl** | tkinter.Widget (conceptual)
 
 ### Non-windowed Controls
 
-- **TControl** | WINDOW control (Clarion control on a WINDOW)
-  - **TGraphicControl** | Non-input visual controls: PROMPT/STRING/BOX/LINE/IMAGE
-    - **TLabel** | PROMPT (label)
-    - **TStaticText** | STRING or PROMPT
-    - **TPaintBox** | REGION + custom drawing (WinAPI/GDI)
-    - **TShape** | BOX/LINE/ELLIPSE/REGION
-    - **TBevel** | PANEL/BOX/LINE styling
-    - **TImage** | IMAGE control
-    - **TSpeedButton** | BUTTON (flat/toolbar style)
+- **TControl** | tkinter.Widget (conceptual)
+  - **TGraphicControl** | tkinter.Canvas items (drawn shapes/text/images)
+    - **TLabel** | tkinter.Label
+    - **TStaticText** | tkinter.Label
+    - **TPaintBox** | tkinter.Canvas
+    - **TShape** | tkinter.Canvas (rectangle/oval/line)
+    - **TBevel** | tkinter.Frame with relief (sunken/raised)
+    - **TImage** | tkinter.Label (image=PhotoImage) or Canvas image
+    - **TSpeedButton** | tkinter.Button (flat relief)
 
 ### Windowed Controls
 
-- **TControl** | WINDOW control (Clarion control on a WINDOW)
-  - **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
+- **TControl** | tkinter.Widget (conceptual)
+  - **TWinControl** | tkinter.Widget (interactive container/widgets)
 
 #### Forms & Frames
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomForm** | WINDOW + WindowManager (ABC)
-    - **TForm** | WINDOW + WindowManager (ABC)
-  - **TCustomFrame** | No direct equivalent; use child WINDOW/REGION, or embed procedure/template
-    - **TFrame** | No direct equivalent; embed procedure/template or child WINDOW
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomForm** | tkinter.Toplevel (window)
+    - **TForm** | tkinter.Toplevel (or Tk for main form)
+  - **TCustomFrame** | tkinter.Frame
+    - **TFrame** | tkinter.Frame
 
 #### Containers
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TScrollingWinControl** | WINDOW/REGION with scrollbars (PROP:HScroll/PROP:VScroll)
-    - **TScrollBox** | REGION/WINDOW with scrollbars (PROP:HScroll/PROP:VScroll)
-    - **TCustomPanel** | PANEL/GROUP/BOX container
-      - **TPanel** | PANEL control (or GROUP/BOX)
-      - **TGroupBox** | GROUP control (boxed group)
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TScrollingWinControl** | Frame + Scrollbar + Canvas pattern
+    - **TScrollBox** | Canvas + Scrollbar (scrollable frame pattern)
+    - **TCustomPanel** | tkinter.Frame
+      - **TPanel** | tkinter.Frame
+      - **TGroupBox** | tkinter.LabelFrame
 
 #### Standard Controls
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TButtonControl** | BUTTON-family controls
-    - **TButton** | BUTTON
-    - **TCheckBox** | CHECK
-    - **TRadioButton** | RADIO
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TButtonControl** | tkinter.Button family
+    - **TButton** | tkinter.Button
+    - **TCheckBox** | tkinter.Checkbutton
+    - **TRadioButton** | tkinter.Radiobutton
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomEdit** | ENTRY/TEXT family
-    - **TEdit** | ENTRY
-    - **TMaskEdit** | ENTRY with PICTURE (input mask)
-    - **TMemo** | TEXT
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomEdit** | tkinter.Entry/Text
+    - **TEdit** | tkinter.Entry
+    - **TMaskEdit** | tkinter.Entry + validation (validatecommand)
+    - **TMemo** | tkinter.Text
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomComboBox** | COMBO
-    - **TComboBox** | COMBO
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomComboBox** | ttk.Combobox
+    - **TComboBox** | ttk.Combobox
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomListBox** | LIST
-    - **TListBox** | LIST
-    - **TCheckListBox** | LIST with check column / checkboxes
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomListBox** | tkinter.Listbox
+    - **TListBox** | tkinter.Listbox
+    - **TCheckListBox** | Listbox + check variables (custom) / ttk.Treeview w/ images
 
 #### Advanced Controls
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomGrid** | LIST with columns; for data browsing use BrowseClass (ABC)
-    - **TStringGrid** | LIST with columns (string grid behavior via code)
-    - **TDrawGrid** | LIST/REGION with custom draw (or 3rd-party)
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomGrid** | ttk.Treeview (table-like)
+    - **TStringGrid** | ttk.Treeview (table-like)
+    - **TDrawGrid** | tkinter.Canvas (custom draw) or Treeview w/ tags
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomTabControl** | SHEET/TAB
-    - **TTabControl** | SHEET/TAB
-    - **TPageControl** | SHEET with TABs (pages)
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomTabControl** | ttk.Notebook
+    - **TTabControl** | ttk.Notebook
+    - **TPageControl** | ttk.Notebook
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomStatusBar** | STATUS bar control
-    - **TStatusBar** | STATUS bar control
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomStatusBar** | tkinter.Frame + Label (status bar pattern)
+    - **TStatusBar** | tkinter.Frame + Label (status bar pattern)
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TCustomToolBar** | TOOLBAR
-    - **TToolBar** | TOOLBAR
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TCustomToolBar** | tkinter.Frame (toolbar)
+    - **TToolBar** | tkinter.Frame (toolbar)
 
-- **TWinControl** | Interactive controls on a WINDOW (most Clarion controls)
-  - **TTreeView** | TREE
-  - **TListView** | LIST (optionally with icons)
-  - **TRichEdit** | TEXT (RTF via ActiveX/RichEdit control if needed)
-  - **TProgressBar** | PROGRESS
-  - **TTrackBar** | SLIDER
-  - **TUpDown** | SPIN
+- **TWinControl** | tkinter.Widget (interactive container/widgets)
+  - **TTreeView** | ttk.Treeview
+  - **TListView** | ttk.Treeview (columns)
+  - **TRichEdit** | tkinter.Text (rich text via tags; no full RTF)
+  - **TProgressBar** | ttk.Progressbar
+  - **TTrackBar** | tkinter.Scale
+  - **TUpDown** | tkinter.Spinbox
 
 ---
 
