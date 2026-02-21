@@ -1,6 +1,6 @@
 ## Try Out, Expire, and Go (RYB_TRYOUTEXPIREGO.TPW)
 
-![A](https://github.com/RobertArtigas/RYB/blob/master/images/TRYEXPIREGO_01.PNG)
+![A](https://github.com/RobertArtigas/RYB/tree/master/imagewiki/TRYEXPIREGO_01.PNG)
 
 ##
 ###
