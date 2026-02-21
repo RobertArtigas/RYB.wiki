@@ -1,3 +1,15 @@
+In most applications, the application icons in all the windows tend to be a mixture of different icon types or collections across windows.
+There is never enough time to go and change the icons by hand in all those windows.
+This template assists with that challenge.
+
+For all the generated windows, the application Control FEQ names are all the same (?Ok, ?Cancel, etc.). 
+So with this template, you can use those window template names, check for them, and change the property icon name.
+No matter where they are located, your application-generated windows have consistent icons.
+
+If you have additional template chains in an application that use different FEQ names for the buttons
+, you will have to modify the template to include those items.
+There is an example of how to do that in the template.
+
 ## Application Icons (RYB_ICONS.TPW)
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/ICONS_01.PNG)
