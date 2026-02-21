@@ -1,3 +1,11 @@
+This template was created as a request for a modification to the "Try Out and Expire" template.
+The individual wanted a way to programmatically disable the expiration date check.
+The application also had additional security built in, and the request was reasonable.
+
+So I took the original template and created a new template that fit the requirements.
+That way those folks that had the original template implemented, would not be surprised when something changed
+if they upgraded to a new version of the templates. 
+
 ## Try Out, Expire, and Go (RYB_TRYOUTEXPIREGO.TPW)
 
 ![A](https://github.com/RobertArtigas/RYB/blob/master/images/TRYEXPIREGO_01.PNG)
