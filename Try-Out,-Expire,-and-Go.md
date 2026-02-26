@@ -35,3 +35,15 @@ if they upgraded to a new version of the templates.
 
 ##
 ###
+
+[The Old Code](https://www.youtube.com/watch?v=GQXy84W2AZU) <br/>
+DragonHeart <br/>
+ <br/>
+A knight is sworn to valor. <br/>
+His heart knows only virtue. <br/>
+His blade defends the helpless. <br/>
+His might upholds the weak. <br/>
+His word speaks only truth. <br/>
+His wrath undoes the wicked! <br/>
+ <br/>
+##
